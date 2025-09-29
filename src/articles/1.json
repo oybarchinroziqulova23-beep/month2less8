@@ -1,0 +1,11 @@
+{
+  "id": 1,
+  "title": "JavaScript Asoslari",
+  "content": "JavaScript — veb dasturlash tili bolib, brauzer va server tomonida ishlatiladi. U DOM manipulyatsiya, event handling va API chaqiriqlarida keng qo‘llaniladi. Yangi boshlovchilar uchun let, const, function, loop va array metodlarini o‘rganish muhim.",
+  "author": "Ali Karimov",
+  "tags": ["JavaScript", "Frontend", "Programming"],
+  "views": 85,
+  "likes": 12,
+  "status": "published",
+  "date": "2025-09-29"
+}

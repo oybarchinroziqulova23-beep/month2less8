@@ -1,0 +1,11 @@
+{
+  "id": 2,
+  "title": "Python va Ma’lumotlar Ilmi",
+  "content": "Python tili ma’lumotlar ilmi, sun’iy intellekt va mashinani o‘qitishda eng mashhur vositalardan biridir. NumPy, Pandas va Matplotlib kutubxonalari yordamida ma’lumotlarni qayta ishlash va vizualizatsiya qilish juda qulay. Katta datasetlar ustida ishlash uchun esa PySpark yoki Dask qo‘llaniladi.",
+  "author": "Dilnoza Islomova",
+  "tags": ["Python", "Data Science", "AI"],
+  "views": 132,
+  "likes": 25,
+  "status": "published",
+  "date": "2025-09-28"
+}

@@ -1,0 +1,25 @@
+{
+  "name": "month2less8",
+  "version": "1.0.0",
+  "description": "",
+  "main": "app.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/oybarchinroziqulova23-beep/month2less8.git"
+  },
+  "type": "module",
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/oybarchinroziqulova23-beep/month2less8/issues"
+  },
+  "homepage": "https://github.com/oybarchinroziqulova23-beep/month2less8#readme",
+  "dependencies": {
+    "express": "^5.1.0",
+    "express-session": "^1.18.2"
+  }
+}

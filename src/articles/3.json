@@ -1,0 +1,11 @@
+{
+  "id": 3,
+  "title": "Bulutli Texnologiyalar",
+  "content": "Bulutli hisoblash (Cloud Computing) bugungi kunda dasturiy ta’minot ishlab chiqishda ajralmas qismga aylandi. AWS, Azure va Google Cloud kabi xizmatlar yordamida dasturlarni tezkorlik bilan joylashtirish va kengaytirish mumkin. DevOps amaliyotida bulutli xizmatlar asosiy rol o‘ynaydi.",
+  "author": "Jasur Bekmurodov",
+  "tags": ["Cloud", "AWS", "DevOps"],
+  "views": 76,
+  "likes": 9,
+  "status": "draft",
+  "date": "2025-09-27"
+}
