@@ -3,16 +3,16 @@ import { login, getDashboard, addArticle, editArticle, deleteArticle } from "../
 
 const router = Router();
 
-function isAuthen(req, res, next) {
-    if (req.session && req.session.isAdmin) {
+function isAuth( req,res, next){
+    if(req.session && req.session.isAdmin){
         return next();
     }
-    res.status(401).send("Unauthorized. Please log in as admin.");
+    res.status(404).send("Not authorized yet,please log in ")
 }
 
 router.post("/login", login);
-router.get("/dashboard", isAuthen, getDashboard);
-router.post("/add", isAuthen, addArticle);
-router.post("/edit/:id", isAuthen, editArticle);
-router.post("/delete/:id", isAuthen, deleteArticle);
+router.get("/dashboard", isAuth, getDashboard);
+router.post("/add", isAuth, addArticle);
+router.post("/edit/:id", isAuth, editArticle);
+router.post("/delete/:id", isAuth, deleteArticle);
 export default router;
